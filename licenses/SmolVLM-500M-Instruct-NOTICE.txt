@@ -1,0 +1,7 @@
+Model: HuggingFaceTB/SmolVLM-500M-Instruct
+Source: https://huggingface.co/HuggingFaceTB/SmolVLM-500M-Instruct
+License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+The extension bundles unmodified Q4 ONNX weights from this model repository in
+dist/models/HuggingFaceTB/SmolVLM-500M-Instruct. The bundle does not fine-tune or
+alter the weights.

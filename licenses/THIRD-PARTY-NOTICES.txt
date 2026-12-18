@@ -1,0 +1,14 @@
+Third-party components bundled in this extension
+=================================================
+
+Transformers.js (@huggingface/transformers) - Apache License 2.0
+  Full license text: LICENSES/transformers-js-Apache-2.0.txt
+
+ONNX Runtime Web (onnxruntime-web) - MIT License
+  https://github.com/microsoft/onnxruntime
+  The package declares the MIT license; it is bundled as WebAssembly and
+  JavaScript runtime files inside background.js and the emitted .wasm file.
+
+SmolVLM-500M-Instruct model - Apache License 2.0
+  See SmolVLM-500M-Instruct-NOTICE.txt. Q4 ONNX weights are bundled unmodified
+  under dist/models/HuggingFaceTB/SmolVLM-500M-Instruct.
